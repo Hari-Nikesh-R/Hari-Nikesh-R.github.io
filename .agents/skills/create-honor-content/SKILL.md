@@ -11,8 +11,8 @@ This skill assists in formatting and creating honors, awards, and recognition po
 
 Posts in the honors section showcase awards, recognitions, notable alumni achievements, speaker honors, and academic/community accolades.
 
-- **Content Path:** `portfolio/mysite/content/honors/<slug>/index.md`
-- **Image Assets Path:** `portfolio/mysite/assets/images/<image_folder>/<image_name>`
+- **Content Path:** `mysite/content/honors/<slug>/index.md`
+- **Image Assets Path:** `mysite/assets/images/<image_folder>/<image_name>`
 - **Image References in Markdown & Frontmatter:** `images/<image_folder>/<image_name>`
 
 ---
@@ -92,31 +92,46 @@ Honors posts typically follow one of two variations depending on whether they re
 
 ---
 
+---
+
+## Input Validation & Questioning Checklist
+
+Before generating the file, the agent **MUST** validate all supplied inputs against the checklist below. If any required information is missing or deviates from expectations, **stop and ask the user clarifying questions**:
+
+### 1. Mandatory Data Checks (Ask if missing)
+- **Title**: Honor or award title (e.g., `Alumni Service Award @ Sri Eshwar College of Engineering 2026`).
+- **Date**: YYYY-MM-DD (must not be in the future relative to UTC).
+- **Description**: 1-2 sentence summary for preview.
+- **Issuer / Organization**: Body or institution presenting the recognition.
+- **Narrative Content**: Summary, contributions, learnings, or acceptance story.
+- **Format Selection**: Confirm whether this is **Option A (Award / Credential)** or **Option B (Event / Ceremony)**.
+- **Images**: Confirm image folder name and file names in `mysite/assets/images/<image_folder>/`.
+
+### 2. Context Deviation & Anomaly Detection (Ask to clarify)
+- **Standard Community Talk Deviation**: If the entry is a regular tech talk or meetup presentation without an award or honorary recognition, ask: *"This appears to be a community talk/presentation. Would you prefer adding this to the **Community** section (`mysite/content/community/`) instead?"*
+- **Academic Degree Deviation**: If the user is submitting a graduation degree (e.g. B.E. or M.Tech degree itself, rather than an alumni honor or gold medal), redirect to **Education** (`mysite/content/education/`).
+- **Employment Promotion Deviation**: If the entry is a corporate job promotion or title change, redirect to **Experience** (`mysite/content/experience/`).
+
+---
+
 ## Step-by-Step Instructions
 
 1. **Extract/Request Info**:
-   - If not already provided by the user, extract or ask for:
-     - **Title** (e.g., `Alumni Service Award @ Sri Eshwar College of Engineering 2026`)
-     - **Date** (YYYY-MM-DD; must not be in the future relative to UTC, e.g. current or event date)
-     - **Description** (1-2 sentence summary for meta/preview)
-     - **Issuer / Organization** (e.g., `Sri Eshwar College of Engineering`, `Bangalore Java User Group`)
-     - **Event / Story Content** (Summary, contributions, learnings, key quotes)
-     - **Images** (Folder name and image file names)
-     - **Relevant Links** (e.g., LinkedIn post URL)
-     - **Tags** (Always include `"honor"` and `"award"`, plus specific tags like `"alumni"`, `"mentorship"`, `"recognition"`)
+   - Check all required fields against the checklist above.
+   - If anything is missing or deviated, prompt the user with clarifying questions.
 
 2. **Generate Slug**:
    - Create a URL-friendly lowercase kebab-case slug based on the title (e.g., `alumni-service-award-sece-2026`, `best-alumni-2023-cce`).
 
 3. **Determine Filepath**:
    - The markdown post must be saved at:
-     `portfolio/mysite/content/honors/<slug>/index.md`
+     `mysite/content/honors/<slug>/index.md`
 
 4. **Asset Placement Verification**:
-   - Images are loaded from Hugo assets: `portfolio/mysite/assets/images/<image_folder>/`
+   - Images are loaded from Hugo assets: `mysite/assets/images/<image_folder>/`
    - Paths in markdown and frontmatter must be referenced as `images/<image_folder>/<image_name>`.
 
 5. **Draft and Write Content**:
-   - Construct the frontmatter and markdown body adhering to the template above.
-   - Write the file to `portfolio/mysite/content/honors/<slug>/index.md`.
-   - Remind the user to place any referenced images into `portfolio/mysite/assets/images/<image_folder>/`.
+   - Construct the frontmatter and markdown body adhering to Option A or Option B above.
+   - Write the file to `mysite/content/honors/<slug>/index.md`.
+   - Remind the user to place any referenced images into `mysite/assets/images/<image_folder>/`.
