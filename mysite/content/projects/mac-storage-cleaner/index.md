@@ -80,4 +80,5 @@ Run safe cleanup:
 ## Links
 
 - **GitHub Repository**: [mac-storage-cleaner](https://github.com/Hari-Nikesh-R/mac-storage-cleaner)
+- **Blog / Writeup**: [I Almost Built an AI Agent to Delete Cache Files — Then I Came to My Senses (Medium)](https://medium.com/@hari.nikesh.r.cce/i-almost-built-an-ai-agent-to-delete-cache-files-then-i-came-to-my-senses-92688b57ec70)
 - **License**: MIT License
