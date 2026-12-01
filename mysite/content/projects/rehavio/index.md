@@ -7,13 +7,18 @@ tags: ["projects", "android", "product", "health", "offline-first"]
 summary: "Offline-first rehab tracking with structured documentation and easy reporting."
 weight: 3
 projectCategories: ["mobile"]
+featureimage: "images/rehavio/rehavio-splash.jpg"
 ---
+
+![Rehavio Splash Screen](images/rehavio/rehavio-splash.jpg)
 
 ## Overview
 
 Rehavio is an offline-first rehabilitation tracking application built for coaches, physiotherapists, fitness trainers, and rehabilitation administrators. The idea originated from observing the real-world difficulty of managing rehabilitation records, tracking daily activities, and generating reports consistently.
 
 **Period:** Jan 2026 – Present
+
+![Rehavio Home Dashboard](images/rehavio/rehavio-dashboard.jpg)
 
 ## Problem
 
@@ -30,6 +35,10 @@ This process is time-consuming, repetitive, and often inconsistent.
 
 Rehavio was designed as a lightweight, offline-first solution that simplifies rehabilitation management without depending on internet connectivity or subscription-based systems.
 
+![Client Detail Screen](images/rehavio/rehavio-2.jpg)
+
+![Initial Assessment Form](images/rehavio/rehavio-3.jpg)
+
 ## Key features
 
 - day-to-day rehabilitation activity tracking
@@ -38,6 +47,14 @@ Rehavio was designed as a lightweight, offline-first solution that simplifies re
 - offline-first architecture
 - local data privacy
 - simple and minimal workflow design
+
+![Admin Master Data & Clinic Settings](images/rehavio/rehavio-4.jpg)
+
+![Master Data Configuration Dropdowns](images/rehavio/rehavio-5.jpg)
+
+![Reports & PDF Builder](images/rehavio/rehavio-6.jpg)
+
+![Generated Initial Assessment PDF Report](images/rehavio/rehavio-7.jpg)
 
 ## Impact
 

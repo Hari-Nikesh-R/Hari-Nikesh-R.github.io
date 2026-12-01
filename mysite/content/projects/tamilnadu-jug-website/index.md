@@ -7,7 +7,10 @@ tags: ["projects", "community", "web", "javascript", "vite"]
 summary: "A lightweight community website for events, CFP, and chapter collaboration."
 weight: 5
 projectCategories: ["tools"]
+featureimage: "images/tamilnadu-jug-website/tamilnadu-jug-website-0.jpg"
 ---
+
+![Tamilnadu Java User Group](images/tamilnadu-jug-website/tamilnadu-jug-website-0.jpg)
 
 ## Overview
 
