@@ -2,7 +2,7 @@
 title: "Bulk Editor (Python Package)"
 date: 2023-07-01
 draft: false
-weight: 2
+weight: 18
 isAiProject: true
 projectCategories: ["ai", "tools"]
 description: "Open-source Python package powered by OpenCV and Pillow for automated batch computer vision and image transformation workflows."
